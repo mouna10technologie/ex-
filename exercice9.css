@@ -1,0 +1,36 @@
+
+input{
+    width: 100px;
+    border-style: dotted solid black  8px
+    
+}
+
+.case{
+    margin: 6px;
+width: 100px
+
+}
+.globale{
+    border-style: dotted solid black  8px;
+    display: flex;
+}
+
+
+.details{
+    width: 400px;
+    height: 70px;
+    padding: 20px;
+    border:10px solid black;
+}
+
+#submit{
+    width: 200px;
+   background-color: cornflowerblue;
+   color: black;
+
+}
+
+
+#de{
+    
+}

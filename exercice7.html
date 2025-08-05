@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exercice7.css">
+</head>
+<body>
+    <div class="globale">
+  <div class="box" id="box1">
+    <div class="front"></div>
+    <div class="back"></div>
+  </div>
+  <div class="box" id="box2">
+    <div class="front"></div>
+    <div class="back"></div>
+  </div>
+  <div class="box" id="box3">
+    <div class="front"></div>
+    <div class="back"></div>
+  </div>
+</div>
+<script>
+const cardsData = {
+  box1: {
+    front: "https://s1.1zoom.me/big3/944/353888-sepik.jpg",
+    back: "https://cdn.pixabay.com/photo/2017/08/01/00/05/sunset-2561006_1280.jpg"
+  },
+  box2: {
+    front: "https://th.bing.com/th/id/R.72d5fe4a49cbb6bfd72f5a032018bfb5?rik=2DWrLDCCupsETw&riu=http%3a%2f%2fwww.weesk.com%2fwallpaper%2fnature%2ffleurs%2f173-fleur-fleurs-nature.jpg&ehk=89zxw1%2fstKR2d96C0qzPho06sHSVuxiMfXkdV3kl4C0%3d&risl=&pid=ImgRaw&r=0",
+    back: "https://cdn.pixabay.com/photo/2016/02/19/11/53/rose-1209227_1280.jpg"
+  },
+  box3: {
+    front: "https://cdn.pixabay.com/photo/2022/01/22/19/14/flower-6958769_1280.jpg",
+    back: "https://cdn.pixabay.com/photo/2019/06/01/19/40/sunflower-4247439_1280.jpg"
+  }
+};
+
+for (const id in cardsData) {
+  const box = document.getElementById(id);
+  const front = box.querySelector('.front');
+  const back = box.querySelector('.back');
+  
+  front.style.backgroundImage = `url(${cardsData[id].front})`;
+  back.style.backgroundImage = `url(${cardsData[id].back})`;
+  
+  box.addEventListener('click', () => {
+    box.classList.toggle('flipped');
+  });
+}
+
+</script>
+
+
+
+</body>
+</html>

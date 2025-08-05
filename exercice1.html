@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exercice1.css">
+</head>
+
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th id="th1">cliquer  </th>
+                <th id="th2">cliquer</th>
+                <th id="th3">cliquer</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="td1">hover</td>
+                <td id="td2">hover</td>
+                <td id="td3">hover</td>
+
+            </tr>
+
+        </tbody>
+        </table>
+        <script>
+            let image1 = document.getElementById("th1")
+            let paragraphe1 = document.getElementById("th2")
+            let list1 = document.getElementById("th3")
+            image1.addEventListener("click", function () {
+                image1.innerHTML = `<img src="https://images.entertainment.ie/person/w780_gDhc9rLbhpXdY8lISD7yPiIhvp4.jpg" alt ="image kate holmes" width="70" height="70">`
+
+            })
+            paragraphe1.addEventListener("click", function () {
+                paragraphe1.innerHTML = `<p>Katie Holmes est une actrice américaine née le 18 décembre 1978. Elle s’est fait connaître grâce à son rôle de Joey Potter dans la série "Dawson’s Creek". Elle a aussi attiré l’attention médiatique par son mariage avec Tom Cruise.</p>`
+            })
+
+            list1.addEventListener("click", function () {
+                list1.innerHTML = `<ul><li>Batman Begins (2005)</li>
+                                       <li>First Daughter (2004)</li>
+                                       <li>The Gift (2000)</li>
+                                       </ul>`
+            })
+
+
+
+
+
+
+            let image2 = document.getElementById("td1")
+            let paragraphe2 = document.getElementById("td2")
+            let list2 = document.getElementById("td3")
+            image2.addEventListener("mouseover", function () {
+                image2.innerHTML = `<img src="https://th.bing.com/th/id/R.258497c31668d5b0c7b495a9a866de5e?rik=aabekGHY%2bhJ1hg&pid=ImgRaw&r=0" alt ="image kate holmes" width="70" height="70">`
+
+            })
+             image2.addEventListener("mouseout", function () {
+                image2.innerHTML = `<p>hover</p>`
+
+            })
+            paragraphe2.addEventListener("mouseover", function () {
+                paragraphe2.innerHTML = `<p>Batman Begins (2005) est un film de super-héros réalisé par Christopher Nolan, qui raconte les origines de Batman, interprété par Christian Bale, face à la corruption de Gotham City.</p>`
+            })
+            paragraphe2.addEventListener("mouseout", function () {
+                paragraphe2.innerHTML = `<p>hover</p>`
+})
+            list2.addEventListener("mouseover", function () {
+                list2.innerHTML = `<ul>
+                                 <li>  Christian Bale  </li>
+                                  <li> Michael Caine   </li>
+                                  <li> Liam Neeson   </li>
+                                       </ul>`
+ })
+                                       list2.addEventListener("mouseout", function () {
+                list2.innerHTML = `<p>hover</p>`
+            })
+
+
+
+
+
+
+
+
+        </script>
+
+
+
+
+
+
+    
+</body>
+
+</html>

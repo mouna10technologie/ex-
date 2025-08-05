@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formulaire d'inscription</h1>
+    <form id="form">
+   <input type="text" id="nom" placeholder="Nom :" required>
+    <input type="text" id="age" placeholder="Age :" required>
+     <input type="text" id="email"  placeholder=" adresse email :" required>
+ <input type="submit" id="button" value="envoyer" >
+
+</form>
+<h2>les personnes inscites sont :</h2>
+ <div  id="resultat"></div>
+     <script>
+let form=document.getElementById("form")
+let resultat=document.getElementById("resultat")
+form.addEventListener("submit",function(event){
+event.preventDefault()
+let Name=document.getElementById("nom").value
+let Age=document.getElementById("age").value
+let Email=document.getElementById("email").value
+
+
+let ligne=document.createElement("p")
+ligne.textContent=`nom:  ${Name}  ,  age : ${Age}  ,  email:  ${Email}`
+resultat.appendChild(ligne)
+
+form.reset()
+})
+
+     </script>
+
+
+</body>
+</html>

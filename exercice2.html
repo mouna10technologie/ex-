@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exercice2.css">
+</head>
+<body>
+    <table>
+<thead>
+<tr>
+    <th id="th1">cliquer</th>
+    <th id="th2"> cliquer</th>
+    <th id="th3">cliquer</th>
+</tr>
+</thead>
+<tbody>
+    <tr>
+        <td id="td1">hover</td>
+        <td id="td2">hover</td>
+        <td id="td3">hover</td>
+    </tr>
+
+</tbody>
+    </table>
+    <script>
+        let image1=document.getElementById("th1")
+         let paragraphe1=document.getElementById("th2")
+         let list1=document.getElementById("th3")
+
+image1.addEventListener("cilck",function(){
+    image1.innerHTML=(`<img src="https://th.bing.com/th/id/R.87f56447605910469e56a9f284a69a6b?rik=DsmL547j3WUrgw&pid=ImgRaw&r=0" alt="image angelina jolie" width="70px" heigth="70px" >`)
+})
+     paragraphe1.addEventListener("cilck",function(){
+    paragraphe1.innerHTML=(`<p>bonjour je suis angelina jolie</p>`)
+
+})
+ list1.addEventListener("cilck",function(){
+    list1.innerHTML=(`<ul>
+                <li> je suis actrice</li>
+                <li> nationalité americaine</li>
+                <li> j'aime ce métier</li>
+                </ul>`)
+
+})
+
+ let image2=document.getElementById("th1")
+         let paragraphe2=document.getElementById("th2")
+         let list2=document.getElementById("th3")
+ mage2.addEventListener("mouseover",function(){
+    image2.innerHTML=(`<img src="https://purepng.com/public/uploads/large/51509906287f0pcjaogrgya5rhumjfdpcbeoadiwsiin3cg3ezleddh6mmqu4v3truhmkyjely4fnyezbstiupkjypfnbao8faoyyg4sfxccvrv.png" alt="image kate perry" width="70px" heigth="70px" >`)
+})
+     paragraphe2.addEventListener("mouseover",function(){
+    paragraphe2.innerHTML=(`<p>bonjour je suis kate perry</p>`)
+
+})
+ list2.addEventListener("mouseover",function(){
+    list2.innerHTML=(`<ul>
+                <li> je suis chanteuse</li>
+                <li> nationalité americaine</li>
+                <li> j'aime ce métier</li>
+                </ul>`)
+ })
+         mage2.addEventListener("mouseout",function(){
+    image2.innerHTML=(`<p>hover</p>`)
+})
+     paragraphe2.addEventListener("mouseout",function(){
+    paragraphe2.innerHTML=(`<p>hover</p>`)
+
+})
+ list2.addEventListener("mouseout",function(){
+    list2.innerHTML=(`<p>hover</p>`)
+
+})
+
+
+
+
+
+         
+    </script>
+</body>
+</html>

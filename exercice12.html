@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaire de Sauvegarde</title>
+</head>
+<body>
+
+  <h1>Ajouter une entrée</h1>
+
+  <form id="entryForm">
+    <label for="title">Titre :</label><br>
+    <input type="text" id="title" required><br><br>
+
+    <label for="description">Description :</label><br>
+    <textarea id="description" rows="4" cols="40" required></textarea><br><br>
+
+    <button type="submit">Enregistrer</button>
+  </form>
+
+  <h2>Entrées enregistrées :</h2>
+  <ul id="entriesList"></ul>
+
+  <script>
+    // Fonction pour récupérer les données du localStorage
+    function getEntries() {
+      const entries = localStorage.getItem('entries');
+      return entries ? JSON.parse(entries) : [];
+    }
+
+    // Fonction pour afficher les entrées
+    function displayEntries() {
+      const entries = getEntries();
+      const entriesList = document.getElementById('entriesList');
+      entriesList.innerHTML = '';
+
+      entries.forEach((entry, index) => {
+        const li = document.createElement('li');
+        li.textContent = `#${index + 1} - ${entry.title}: ${entry.description}`;
+        entriesList.appendChild(li);
+      });
+    }
+
+    // Soumission du formulaire
+    document.getElementById('entryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const title = document.getElementById('title').value.trim();
+      const description = document.getElementById('description').value.trim();
+
+      if (!title || !description) return;
+
+      const entries = getEntries();
+
+      // Ajouter la nouvelle entrée
+      entries.push({ title, description });
+
+      // Sauvegarder dans le localStorage
+      localStorage.setItem('entries', JSON.stringify(entries));
+
+      // Réinitialiser le formulaire
+      this.reset();
+
+      // Afficher les entrées mises à jour
+      displayEntries();
+    });
+
+    // Afficher les entrées au chargement
+    window.onload = displayEntries;
+  </script>
+
+</body>
+</html>

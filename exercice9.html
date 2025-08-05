@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exercice6.css">
+</head>
+<body>
+    
+<form class="formulaire">
+    <div class="globale">
+    <div class="partie1">
+<p><b>Informations Personnelles</b></p>
+<label for="nom">Nom :</label>
+<input type="text" id="nom" name="nom" class="case" placeholder="Nom" ><br><br>
+
+<label for="prenom">Prénom :</label>
+<input type="text" id="prenom" name="prenom" class="case"  placeholder="Prénom"><br><br>
+
+<label for="date">Date de Naissance:</label>
+<input type="date" id="date" name="date" class="case"><br><br>
+
+<label for="email">Email :</label>
+<input type="email" id="email" name="email" class="case"><br><br>
+
+<label for="sex">sex :</label>
+<input list="genre" id="sex" name="sex" class="case" placeholder="sex"><br><br>
+<datalist id="genre">
+<option value="homme"> homme</option>
+<option value="femme"> femme</option>
+</datalist>
+</div>
+
+<div class="partie2">
+
+<p><b>Informations Additionelles</b></p>
+
+<label for="Profil_Linkden">Profil Linkden :</label>
+<input type="text" id="Profil_Linkden" name="Profil Linkden" class="case" placeholder="Profil Linkden" ><br><br>
+<label for="Profil_Github">Profil Github :</label>
+<input type="text" id="Profil_Github" name="Profil Github" class="case" placeholder="Profil Github" ><br><br>
+<label for="Nombre_annee_experiences">Nombre d'annee d'experiences:</label>
+<input type="text" id="Nombre_annee_experiences" name="Nombre d'annee d'experiences" class="case" placeholder="Nombre d'annee d'experiences" ><br><br>
+
+<textarea id="ecrire"  name="ecrire"  cols="5" rows="5" class="case" placeholder="text additionnel" > </textarea> <br>
+
+<p>Selectionner un fichier</p>
+<input type="file">
+</div>
+</div>
+<input type="submit" value="envoyer"  id="submit">
+</form>
+<div class="details" id="de"> 
+    <p >Détails de profils</p>
+</div>
+
+
+
+
+<script>
+let envoyer=document.getElementById("submit")
+
+envoyer.addEventListener("click",function(event){
+    event.preventDefault()
+let Nom=document.getElementById("nom").value 
+let Prenom=document.getElementById("prenom").value
+let Date=document.getElementById("date").value
+let Age=document.getElementById("Nombre_annee_experiences").value
+let linkden=document.getElementById("Profil_Linkden").value
+let Github=document.getElementById("Profil_Github").value
+let Ecrire=document.getElementById("ecrire").value
+  let contenu=document.getElementById("de") 
+  contenu.innerHTML=`
+  
+  <p>${Nom}</p>
+   <p>${Prenom}</p>
+    <p> ${Nombre_annee_experiences}</p>
+   <p>${Date}</p>
+    <p>${ linkden}</p>
+     <p>${Github}</p>
+      <p>${Ecrire}</p>
+  
+})
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>

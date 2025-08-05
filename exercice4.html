@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+<input type="text" id="input1">
+<button id="button1">Entrer</button>
+
+<p id="affichage"></p> <!-- Pour afficher le contenu -->
+
+<script>
+let input1 = document.getElementById("input1");
+let button1 = document.getElementById("button1");
+let affichage = document.getElementById("affichage");
+
+button1.addEventListener("click", function() {
+  // Récupérer l'ancienne valeur (ou chaîne vide si null)
+  let ancienneValeur = localStorage.getItem("nom") || "";
+
+  // Ajouter la nouvelle valeur avec un espace
+  let nouvelleValeur = ancienneValeur + ' ' + input1.value;
+
+  // Stocker la nouvelle chaîne complète
+  localStorage.setItem("nom", nouvelleValeur);
+
+  // Afficher dans la page
+  affichage.textContent = "Valeurs stockées : " + nouvelleValeur;
+
+  // Vider le champ input
+  input1.value = "";
+});
+</script>
+
+</body>
+</html>
